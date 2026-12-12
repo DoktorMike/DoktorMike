@@ -16,9 +16,9 @@
 
 # My latest Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [What do&lpar;TV = 0&rpar; does inside a Bayesian neural network](https://drmike.xyz/posts/do-operator-inside-a-bayesian-neural-network/)
 - [Nvidia stock market manipulation?](https://drmike.xyz/posts/nvidia-market-manipulation/)
 - [Drop AGENTS.md and CLAUDE.md](https://drmike.xyz/posts/drop-agents-md-and-claude-md/)
 - [Give the confounder its own equation](https://drmike.xyz/posts/give-the-confounder-its-own-equation/)
 - [Who’s paying for all of this?](https://drmike.xyz/posts/whos-paying-for-all-of-this/)
-- [We cannot be that stupid](https://drmike.xyz/posts/we-cant-be-that-stupid/)
 <!-- BLOG-POST-LIST:END -->
