@@ -16,9 +16,9 @@
 
 # My latest Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Eighteen points can’t see a singularity](https://drmike.xyz/posts/recursive-self-improvement-eighteen-points/)
+- [Robyn fits your trend before it looks at your media](https://drmike.xyz/posts/meta-robyn-vs-a-known-truth/)
+- [You cannot model NPS!](https://drmike.xyz/posts/you-cannot-model-nps/)
+- [What Google’s Meridian makes of branded search](https://drmike.xyz/posts/what-meridian-makes-of-branded-search/)
 - [What do&lpar;TV = 0&rpar; does inside a Bayesian neural network](https://drmike.xyz/posts/do-operator-inside-a-bayesian-neural-network/)
-- [Nvidia stock market manipulation?](https://drmike.xyz/posts/nvidia-market-manipulation/)
-- [Drop AGENTS.md and CLAUDE.md](https://drmike.xyz/posts/drop-agents-md-and-claude-md/)
-- [Give the confounder its own equation](https://drmike.xyz/posts/give-the-confounder-its-own-equation/)
-- [Who’s paying for all of this?](https://drmike.xyz/posts/whos-paying-for-all-of-this/)
 <!-- BLOG-POST-LIST:END -->
